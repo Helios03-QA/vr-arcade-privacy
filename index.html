@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
@@ -8,43 +8,67 @@
   body { font-family: Arial, Helvetica, sans-serif; max-width: 760px; margin: 40px auto; padding: 0 16px; line-height: 1.6; color: #1a1f33; }
   h1 { font-size: 28px; }
   h2 { font-size: 20px; margin-top: 28px; }
+  table { border-collapse: collapse; width: 100%; margin: 12px 0; }
+  th, td { border: 1px solid #c8cde0; padding: 8px; text-align: left; vertical-align: top; font-size: 15px; }
+  th { background: #eef1fa; }
   .small { color: #555; font-size: 14px; }
 </style>
 </head>
 <body>
 
 <h1>VR Arcade - Privacy Policy</h1>
-<p class="small">Effective date: 25 November 2026</p>
+<p class="small">Effective date: 13 December 2026 (replaces the version of 25 November 2026)</p>
 
-<p>This policy is for the app "VR Arcade" for Meta Quest, made by Hatesh (Your Neighbourhood QA) ("we", "us"). It explains what data the app collects, how it is used, and how you can ask for it to be deleted.</p>
+<p>This policy is for the app "VR Arcade" for Meta Quest, made by Hatesh (Your Neighbourhood QA) ("we", "us"). It explains what data the app collects, how it is used, who it is shared with, how long it is kept, and how you can ask for it to be deleted.</p>
 
 <h2>1. What data the app collects</h2>
-<p><strong>The app does not collect your personal data and does not send any data to us or to anyone else.</strong> It has no accounts, no sign-in, no ads, no analytics, no online features and no tracking. It does not use your microphone, camera pictures or your location.</p>
-<p>The app saves a small amount of information <strong>only on your headset</strong>, so that the game works the way you left it:</p>
+<p>The app uses Meta's Platform SDK, which gives the app the following data from your Meta account. The app asks for this data only so the game and its in-app purchases work.</p>
+<table>
+  <tr><th>Data</th><th>Where it comes from</th><th>Why the app uses it</th></tr>
+  <tr><td><strong>User ID</strong> (a number Meta gives your account for this app)</td><td>Meta Platform SDK</td><td>To sign the app in to Meta's platform, check that you got the app from the Meta Horizon Store, and look up the add-ons you own.</td></tr>
+  <tr><td><strong>Purchases</strong> (which add-ons you own, and their store prices)</td><td>Meta Platform SDK, in-app purchases</td><td>To show prices in your currency, open Meta's checkout when you buy an add-on, unlock what you bought, and give back your add-ons after you reinstall the app.</td></tr>
+  <tr><td><strong>Age group</strong> (for example "child", "teen" or "adult", not your birth date)</td><td>Meta Platform SDK, User Age Group API</td><td>To meet Meta's rules for apps used by mixed ages. The app keeps it in memory only while it runs.</td></tr>
+</table>
+<p>Payment details (card numbers, billing address) are handled only by Meta's checkout. The app never sees them.</p>
+<p>The app also saves a small amount of information <strong>only on your headset</strong>:</p>
 <ul>
-  <li>Your high scores, level progress and star ratings.</li>
+  <li>Your high scores, level progress, star ratings and XP.</li>
   <li>Your settings: volume, music, turning, comfort options, text size, seated mode, and similar choices.</li>
-  <li>A small log file with game events and error messages (for example the name of a scene or an error), plus the headset model, system version, graphics chip and app version. It does not contain your name, your account, or the name of your device. The log is kept on your headset and is only shared if you choose to copy the file and send it to us yourself.</li>
+  <li>A list of the add-ons you own, so they work when you are offline.</li>
+  <li>A small log file with game events and error messages (for example the name of a scene or an error), plus the headset model, system version, graphics chip and app version. It does not contain your name or your user ID.</li>
 </ul>
-<p>The app uses hand and controller tracking (positions of your head, hands and fingers) while you play, so that you can point, grab and swing. This is handled in real time by your headset and the game. We do not record, store or send it.</p>
+<p>The app uses hand and controller tracking (positions of your head, hands and fingers) while you play, so you can point, grab and swing. This is handled in real time on your headset. The app does not record, store or send it.</p>
+<p>The app has no ads, no analytics, and no tracking. It does not use your microphone, camera pictures or location. It does not read your name, profile photo or friends list.</p>
 
 <h2>2. How the data is used</h2>
-<p>The information saved on your headset is used only to run the app: to show your scores, to remember your settings, and, if you share it with us, to find and fix problems. We do not sell it, share it, or use it for advertising or profiling.</p>
+<p>The data above is used only to run the app: check your copy of the app, sell and unlock add-ons, follow Meta's age rules, show your scores and remember your settings. We do not sell your data, and we do not use it for advertising or profiling.</p>
 
-<h2>3. Sharing with others</h2>
-<p>We do not share any data with other people or companies, because we do not receive any. Meta's own systems on your headset (such as the Meta Horizon Store and Meta's tracking features) work under Meta's privacy policies, which apply separately to the app.</p>
+<h2>3. Who the data is shared with</h2>
+<p>The app does not send your data to our own servers. We have none. The user ID, purchase and age group data is exchanged only between the app on your headset and Meta, under the <a href="https://www.meta.com/legal/privacy-policy/">Meta Privacy Policy</a> and the <a href="https://www.meta.com/legal/quest/privacy-policy/">Supplemental Meta Platforms Technologies Privacy Policy</a>. Meta also keeps the record of what you bought. We see only total sales reports from Meta, not who bought what.</p>
 
-<h2>4. How long the data is kept and how to delete it</h2>
-<p>Everything the app saves stays on your headset. You can delete it at any time by <strong>uninstalling the app</strong> or by clearing the app's data in your headset's storage settings. Because we do not receive or store your data on our side, there is nothing on our servers to delete. If you sent us a log file and want it deleted, email us at the address below and we will delete it.</p>
+<h2>4. How long the data is kept</h2>
+<ul>
+  <li>Data on your headset stays until you uninstall the app or clear the app's data.</li>
+  <li>Age group is kept only in memory and is gone when the app closes.</li>
+  <li>Your purchase record is kept by Meta under Meta's own policies, so you keep what you bought.</li>
+  <li>If you email us (for example with a log file), we keep that email only as long as we need to answer you.</li>
+</ul>
 
-<h2>5. Children</h2>
-<p>The app does not knowingly collect any information from anyone, including children. Please follow Meta's age rules for Meta Quest.</p>
+<h2>5. How to delete your data</h2>
+<ul>
+  <li><strong>On your headset:</strong> uninstall the app, or clear its data in your headset's storage settings. This deletes your scores, settings, owned-add-on list and log file.</li>
+  <li><strong>Data we hold:</strong> email <a href="mailto:vrarcadegames@gmail.com">vrarcadegames@gmail.com</a> with the subject "VR Arcade data deletion". We will delete any emails or log files you sent us within 30 days and tell you when it is done.</li>
+  <li><strong>Data Meta holds</strong> (your account, user ID and purchase history): you can see, download or delete it in your Meta account settings at <a href="https://accountscenter.meta.com/">accountscenter.meta.com</a>. We cannot delete Meta's records for you.</li>
+</ul>
 
-<h2>6. Changes to this policy</h2>
-<p>If the app ever changes how it handles data, we will update this page and the effective date before the change goes live.</p>
+<h2>6. Children</h2>
+<p>The app is for mixed ages. For younger players it uses only the age group Meta gives it, as described above, and collects nothing extra. Purchases by children follow Meta's parent-managed account rules, so a parent can approve or block them.</p>
 
-<h2>7. Contact</h2>
-<p>Questions or deletion requests: hatesh03@gmail.com</p>
+<h2>7. Changes to this policy</h2>
+<p>If the app changes how it handles data, we will update this page and its effective date before the change goes live.</p>
+
+<h2 id="contact">8. Contact and support</h2>
+<p>Questions or deletion requests: <a href="mailto:vrarcadegames@gmail.com">vrarcadegames@gmail.com</a></p>
 
 </body>
 </html>
